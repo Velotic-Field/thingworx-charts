@@ -1,0 +1,351 @@
+apiVersion: v1
+entries:
+  always-on-cxserver:
+  - apiVersion: v2
+    appVersion: 9.2.1
+    created: "2025-03-24T18:24:02.108699-04:00"
+    description: A Helm chart for Kubernetes
+    digest: d83d03547de305aafe2398106377be76ee9a0457349ea7b2b0402985e7d08a1b
+    name: always-on-cxserver
+    urls:
+    - always-on-cxserver-2.0.26.tgz
+    version: 2.0.26
+  certificate-manager:
+  - apiVersion: v2
+    created: "2025-03-24T18:24:02.108935-04:00"
+    description: A Helm chart for Generating Certificates
+    digest: 845b7505c93146e9dc1e90446869cb935fbac919807fb6d6cd2885ee5b13e323
+    name: certificate-manager
+    type: application
+    urls:
+    - certificate-manager-1.0.7.tgz
+    version: 1.0.7
+  emessage-cxserver:
+  - apiVersion: v2
+    appVersion: "1.0"
+    created: "2025-03-24T18:24:02.109471-04:00"
+    description: A Helm chart for Kubernetes
+    digest: 7cf74d32a2d80c68dea6e379b240e6d51edb9fd6fa06113ba887081aebb7a0b8
+    name: emessage-cxserver
+    urls:
+    - emessage-cxserver-2.1.22.tgz
+    version: 2.1.22
+  graphite-exporter:
+  - apiVersion: v2
+    appVersion: "1.0"
+    created: "2025-03-24T18:24:02.109916-04:00"
+    dependencies:
+    - name: common
+      repository: https://charts.helm.sh/incubator
+      version: 0.0.5
+    description: A Helm chart for Kubernetes
+    digest: c53c8cf31bc94e32371854ef07a78b109d6bdeae67cbcf0beda393a73716f1fe
+    name: graphite-exporter
+    urls:
+    - graphite-exporter-1.2.3.tgz
+    version: 1.2.3
+  ignite:
+  - apiVersion: v1
+    appVersion: 2.17.0
+    created: "2025-03-24T18:24:02.110426-04:00"
+    description: Apache Ignite is an open-source distributed database, caching and
+      processing platform designed to store and compute on large volumes of data across
+      a cluster of nodes.
+    digest: 47881ba90c1be0653d6efbeffe77c55be8684e22625da5262656eb45351d1769
+    home: https://ignite.apache.org/
+    icon: https://ignite.apache.org/images/Ignite_tm_Logo_wht_RGB.svg
+    keywords:
+    - java
+    - datagrid
+    - caching
+    - jvm
+    - sql
+    - key-value
+    - nosql
+    - distributed
+    name: ignite
+    sources:
+    - https://github.com/apache/ignite
+    urls:
+    - ignite-2.0.23.tgz
+    version: 2.0.23
+  influxdb:
+  - annotations:
+      category: Database
+      licenses: Apache-2.0
+    apiVersion: v2
+    appVersion: 2.6.1
+    created: "2025-03-24T18:24:02.113766-04:00"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      tags:
+      - bitnami-common
+      version: 2.x.x
+    description: InfluxDB(TM) is an open source time-series database. It is a core
+      component of the TICK (Telegraf, InfluxDB(TM), Chronograf, Kapacitor) stack.
+    digest: 127123ebfe5b8cd610b0a17a3ece3e47133e1bf31b4dcd12b40c64cff12f226b
+    home: https://github.com/bitnami/charts/tree/main/bitnami/influxdb
+    icon: https://bitnami.com/assets/stacks/influxdb/img/influxdb-stack-220x234.png
+    keywords:
+    - influxdb
+    - tick
+    - database
+    - timeseries
+    maintainers:
+    - name: Bitnami
+      url: https://github.com/bitnami/charts
+    name: influxdb
+    sources:
+    - https://github.com/bitnami/containers/tree/main/bitnami/influxdb
+    - https://www.influxdata.com/products/influxdb-overview/
+    urls:
+    - influxdb-5.4.16.tgz
+    version: 5.4.16
+  influxdb-enterprise:
+  - apiVersion: v1
+    appVersion: 1.10.0
+    created: "2025-03-24T18:24:02.114264-04:00"
+    description: Run InfluxDB Enterprise on Kubernetes
+    digest: 7b858831913bab24baf683867b95fb7e31d77c8d5be85df59c2cf3c33c2eb9bf
+    home: https://www.influxdata.com/time-series-platform/influxdb/
+    keywords:
+    - influxdb
+    - database
+    - timeseries
+    - influxdata
+    maintainers:
+    - email: david@rawkode.com
+      name: rawkode
+    - email: chobbs@influxdata.com
+      name: chobbs
+    name: influxdb-enterprise
+    sources:
+    - https://github.com/influxdata/influxdb
+    urls:
+    - influxdb-enterprise-0.1.22.tgz
+    version: 0.1.22
+  ingress-nginx:
+  - annotations:
+      artifacthub.io/changes: |
+        - "Added a doc line to the missing helm value service.internal.loadBalancerIP (#9406)"
+        - "feat(helm): Add loadBalancerClass (#9562)"
+        - "added helmshowvalues example (#10019)"
+        - "Update Ingress-Nginx version controller-v1.8.1"
+      artifacthub.io/prerelease: "false"
+    apiVersion: v2
+    appVersion: 1.8.1
+    created: "2025-03-24T18:24:02.116042-04:00"
+    description: Ingress controller for Kubernetes using NGINX as a reverse proxy
+      and load balancer
+    digest: 0aea1a819c0158b65972978e06f21e9b2d3c81bbdd1f2b1572f2bf12303475b5
+    home: https://github.com/kubernetes/ingress-nginx
+    icon: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nginx_logo.svg/500px-Nginx_logo.svg.png
+    keywords:
+    - ingress
+    - nginx
+    kubeVersion: '>=1.20.0-0'
+    maintainers:
+    - name: rikatz
+    - name: strongjz
+    - name: tao12345666333
+    name: ingress-nginx
+    sources:
+    - https://github.com/kubernetes/ingress-nginx
+    urls:
+    - ingress-nginx-4.7.1.tgz
+    version: 4.7.1
+  postgresql:
+  - annotations:
+      category: Database
+      licenses: Apache-2.0
+    apiVersion: v2
+    appVersion: 15.2.0
+    created: "2025-03-24T18:24:02.11892-04:00"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      tags:
+      - bitnami-common
+      version: 2.x.x
+    description: PostgreSQL (Postgres) is an open source object-relational database
+      known for reliability and data integrity. ACID-compliant, it supports foreign
+      keys, joins, views, triggers and stored procedures.
+    digest: f5923ef2b65f58cb934aa94445cd5e6cec99925e70f577b370c1517f5ca5446f
+    home: https://github.com/bitnami/charts/tree/main/bitnami/postgresql
+    icon: https://bitnami.com/assets/stacks/postgresql/img/postgresql-stack-220x234.png
+    keywords:
+    - postgresql
+    - postgres
+    - database
+    - sql
+    - replication
+    - cluster
+    maintainers:
+    - name: Bitnami
+      url: https://github.com/bitnami/charts
+    name: postgresql
+    sources:
+    - https://github.com/bitnami/containers/tree/main/bitnami/postgresql
+    - https://www.postgresql.org/
+    urls:
+    - postgresql-12.2.6.tgz
+    version: 12.2.6
+  postgresql-ha:
+  - annotations:
+      category: Database
+    apiVersion: v2
+    appVersion: 11.13.0
+    created: "2025-03-24T18:24:02.121351-04:00"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      version: 1.x.x
+    description: Chart for PostgreSQL with HA architecture (using Replication Manager
+      (repmgr) and Pgpool).
+    digest: c31010f883d74d6f72b3515e7a912dde7217e179c642652ca2c07bdf5ddd0eb7
+    home: https://github.com/bitnami/charts/tree/master/bitnami/postgresql-ha
+    icon: https://bitnami.com/assets/stacks/postgresql/img/postgresql-stack-220x234.png
+    keywords:
+    - postgresql
+    - repmgr
+    - pgpool
+    - postgres
+    - database
+    - sql
+    - replication
+    - cluster
+    - high availability
+    maintainers:
+    - email: containers@bitnami.com
+      name: Bitnami
+    name: postgresql-ha
+    sources:
+    - https://github.com/bitnami/bitnami-docker-postgresql
+    - https://www.postgresql.org/
+    urls:
+    - postgresql-ha-7.11.1.tgz
+    version: 7.11.1
+  prometheus-postgres-exporter:
+  - apiVersion: v2
+    appVersion: 0.8.0
+    created: "2025-03-24T18:24:02.121855-04:00"
+    description: A Helm chart for prometheus postgres-exporter
+    digest: 5b3ad7aa54c75bbfaf39fc372f4d46fe91795a08611c818af7fb327f45946be0
+    home: https://github.com/wrouesnel/postgres_exporter
+    keywords:
+    - postgresql
+    - prometheus
+    - exporter
+    maintainers:
+    - email: gianrubio@gmail.com
+      name: gianrubio
+    - email: zanhsieh@gmail.com
+      name: zanhsieh
+    name: prometheus-postgres-exporter
+    sources:
+    - https://github.com/wrouesnel/postgres_exporter
+    type: application
+    urls:
+    - prometheus-postgres-exporter-2.0.0.tgz
+    version: 2.0.0
+  provisioning:
+  - apiVersion: v2
+    created: "2025-03-24T18:24:02.122125-04:00"
+    description: Provision secrets and PVC
+    digest: f33b3cce8fe2631444d7580e488a7ae619366fd822dba48b0c9b5cf119e8ec5c
+    name: provisioning
+    type: application
+    urls:
+    - provisioning-1.0.11.tgz
+    version: 1.0.11
+  security-common:
+  - apiVersion: v2
+    created: "2025-03-24T18:24:02.122287-04:00"
+    description: Common Security Tool to create a Keystore and encrypt sensitive values
+    digest: d08ea6ecc40c222ee3f2cb86d76771caa8db6ab114406e68b6bd8cb2350dd7bb
+    name: security-common
+    type: application
+    urls:
+    - security-common-1.0.5.tgz
+    version: 1.0.5
+  thingworx-database:
+  - apiVersion: v2
+    created: "2025-03-24T18:24:02.1225-04:00"
+    description: A Helm chart for managing a thingworx database
+    digest: 41fe289ffaff97c64d30d1248dbad78ed9ad8317d511ff959562a0e93516ae1a
+    name: thingworx-database
+    type: application
+    urls:
+    - thingworx-database-1.0.4.tgz
+    version: 1.0.4
+  thingworx-gas:
+  - apiVersion: v2
+    appVersion: 7.1.0
+    created: "2025-03-24T18:24:02.122688-04:00"
+    description: A Helm chart for deploying ThingWorx GAS on Kubernetes
+    digest: 86afa461d7433ed159e67a1b6ed999195ebe7e90643e8b4915600fb61740f9ea
+    name: thingworx-gas
+    urls:
+    - thingworx-gas-1.0.0.tgz
+    version: 1.0.0
+  thingworx-monitoring:
+  - apiVersion: v2
+    created: "2025-03-24T18:24:02.124622-04:00"
+    description: A Helm chart for deploying Thingworx Grafana Dashboards
+    digest: 9ac9c896e9128708182c4217bcfe6a52beb6b03ab32700c21aedd99aa3be40a3
+    name: thingworx-monitoring
+    type: application
+    urls:
+    - thingworx-monitoring-0.2.6.tgz
+    version: 0.2.6
+  thingworx-postgres:
+  - apiVersion: v2
+    created: "2025-03-24T18:24:02.12479-04:00"
+    description: A Helm chart for deploying the thingworx postgres container.  This
+      is a legacy chart for 8.5
+    digest: f3fd8581fa9aad0ea84a66421b4324984df21ae3ee5a0a3a3f96700df84cbae2
+    name: thingworx-postgres
+    type: application
+    urls:
+    - thingworx-postgres-1.0.1.tgz
+    version: 1.0.1
+  thingworx-server:
+  - apiVersion: v2
+    created: "2025-03-24T18:24:02.127758-04:00"
+    description: A Helm chart for deploying Thingworx on Kubernetes
+    digest: 385c5de9140ac33c076debbff5150db374de9e9b18174158a63e85e81713e95f
+    name: thingworx-server
+    urls:
+    - thingworx-server-1.0.118.tgz
+    version: 1.0.118
+  zookeeper:
+  - annotations:
+      category: Infrastructure
+      licenses: Apache-2.0
+    apiVersion: v2
+    appVersion: 3.8.2
+    created: "2025-03-24T18:24:02.129691-04:00"
+    dependencies:
+    - name: common
+      repository: oci://registry-1.docker.io/bitnamicharts
+      tags:
+      - bitnami-common
+      version: 2.x.x
+    description: Apache ZooKeeper provides a reliable, centralized register of configuration
+      data and services for distributed applications.
+    digest: 6864257f20aa3258704d3092d8846c2ec6c4fead64149396e74759ad381a31f3
+    home: https://bitnami.com
+    icon: https://bitnami.com/assets/stacks/zookeeper/img/zookeeper-stack-220x234.png
+    keywords:
+    - zookeeper
+    maintainers:
+    - name: VMware, Inc.
+      url: https://github.com/bitnami/charts
+    name: zookeeper
+    sources:
+    - https://github.com/bitnami/charts/tree/main/bitnami/zookeeper
+    urls:
+    - zookeeper-11.4.10.tgz
+    version: 11.4.10
+generated: "2025-03-24T18:24:02.108017-04:00"
