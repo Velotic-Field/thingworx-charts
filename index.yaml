@@ -50,6 +50,15 @@ entries:
   emessage-cxserver:
   - apiVersion: v2
     appVersion: "1.0"
+    created: "2026-12-24T18:40:09.5138966-05:00"
+    description: A Helm chart for Kubernetes
+    digest: 11c06e1ff7a00aaa9c1bf819b035ff0e4c2c7efc2ea3129a38d31e4d2d4bf395
+    name: emessage-cxserver
+    urls:
+    - https://velotic-field.github.io/thingworx-charts/emessage-cxserver-4.0.1.tgz
+    version: 4.0.1
+  - apiVersion: v2
+    appVersion: "1.0"
     created: "2025-03-25T02:12:05.591725-04:00"
     description: A Helm chart for Kubernetes
     digest: 7cf74d32a2d80c68dea6e379b240e6d51edb9fd6fa06113ba887081aebb7a0b8
@@ -206,6 +215,25 @@ entries:
     urls:
     - ingress-nginx-4.7.1.tgz
     version: 4.7.1
+  mssql-linux:
+  - apiVersion: v1
+    appVersion: 14.0.3023.8
+    created: "2026-12-24T18:40:09.5149314-05:00"
+    description: SQL Server 2017 Linux Helm Chart
+    digest: 4f6955d1c91a366f6179a8222e4e9ce649af092f303629f20d3d071b6a31cb03
+    home: https://hub.docker.com/r/microsoft/mssql-server-linux/
+    icon: https://img-prod-cms-rt-microsoft-com.akamaized.net/cms/api/am/imageFileData/RE1I4Dx
+    maintainers:
+    - email: tliddle30@gmail.com
+      name: thomasliddledba
+    - email: winromulus@winromulus.com
+      name: winromulus
+    name: mssql-linux
+    sources:
+    - https://hub.docker.com/r/microsoft/mssql-server-linux/
+    urls:
+    - https://velotic-field.github.io/thingworx-charts/mssql-linux-0.11.3.tgz
+    version: 0.11.3
   postgresql:
   - annotations:
       images: |
@@ -396,6 +424,15 @@ entries:
     - provisioning-1.0.14.tgz
     version: 1.0.14
   - apiVersion: v2
+    created: "2026-12-24T18:40:09.5154603-05:00"
+    description: Provision secrets and PVC
+    digest: c353e0e44fecaae9e3cea5e6186a90587fd3397ffbc25ab310918f09f68b994e
+    name: provisioning
+    type: application
+    urls:
+    - https://velotic-field.github.io/thingworx-charts/provisioning-1.0.13.tgz
+    version: 1.0.13
+  - apiVersion: v2
     created: "2025-03-25T02:12:05.606593-04:00"
     description: Provision secrets and PVC
     digest: f33b3cce8fe2631444d7580e488a7ae619366fd822dba48b0c9b5cf119e8ec5c
@@ -510,6 +547,14 @@ entries:
     - thingworx-server-1.3.4.tgz
     version: 1.3.4
   - apiVersion: v2
+    created: "2026-12-24T18:40:09.5198486-05:00"
+    description: A Helm chart for deploying Thingworx on Kubernetes
+    digest: 549d394c9def6ff850e8735521f061ff77d3f5d5067a5ed837861f31e469f709
+    name: thingworx-server
+    urls:
+    - https://velotic-field.github.io/thingworx-charts/thingworx-server-1.3.3.tgz
+    version: 1.3.3
+  - apiVersion: v2
     created: "2026-12-24T01:18:38.8421958-05:00"
     description: A Helm chart for deploying Thingworx on Kubernetes
     digest: a79b4cf6a012770cce5e7bdd282e5b56f7107352ba611340484a307a5f703fc8
@@ -525,6 +570,15 @@ entries:
     urls:
     - thingworx-server-1.0.118.tgz
     version: 1.0.118
+  twx-ai-assistant:
+  - apiVersion: v2
+    created: "2026-12-24T18:40:09.52093-05:00"
+    description: A Helm chart for deploying Thingworx AI Assistant on Kubernetes
+    digest: 929b817c2da5bd5c234bf4ef984f991dd2e53926d29b72aa03cf7a36b15278a5
+    name: twx-ai-assistant
+    urls:
+    - https://velotic-field.github.io/thingworx-charts/twx-ai-assistant-0.1.28.tgz
+    version: 0.1.28
   zookeeper:
   - annotations:
       category: Infrastructure
@@ -587,4 +641,4 @@ entries:
     urls:
     - zookeeper-11.4.10.tgz
     version: 11.4.10
-generated: "2026-12-24T01:51:23.974516-05:00"
+generated: "2026-12-24T18:40:09.5128635-05:00"
