@@ -12,6 +12,15 @@ entries:
     version: 2.0.26
   certificate-manager:
   - apiVersion: v2
+    created: "2026-12-24T01:46:48.5575122-05:00"
+    description: A Helm chart for Generating Certificates
+    digest: c2776961ad5f91fbff10190b741ad77c7377bff240cfd9a6c23b3052a7e89273
+    name: certificate-manager
+    type: application
+    urls:
+    - certificate-manager-1.1.2.tgz
+    version: 1.1.2
+  - apiVersion: v2
     created: "2026-12-24T01:18:38.8303698-05:00"
     description: A Helm chart for Generating Certificates
     digest: 02b0680ccff6127fdff8a3191cc42aee13aec47edc3fdb6ca6c5e529a94a8344
@@ -166,6 +175,50 @@ entries:
     version: 4.7.1
   postgresql:
   - annotations:
+      images: |
+        main: quay.io/rfcurated/postgres:17.8-jammy-bnt-rfcurated
+        mainFips: quay.io/rfcurated/postgres:17.8-jammy-bnt-fips-rfcurated
+        dependencies:
+          - quay.io/rfcurated/os-shell:12-jammy-bnt-rfcurated
+          - quay.io/rfcurated/prometheuscommunity/postgres-exporter:0.17.1-jammy-bnt-rfcurated
+        supportedImages:
+          - quay.io/rfcurated/postgres:17.8-alpine3.21-bnt-fips-rfcurated
+          - quay.io/rfcurated/postgres:17.8-alpine3.21-bnt-rfcurated
+          - quay.io/rfcurated/postgres:17.8-jammy-bnt-fips-rfcurated
+          - quay.io/rfcurated/postgres:17.8-jammy-bnt-rfcurated
+          - quay.io/rfcurated/postgres:16.6-alpine3.21-bnt-fips-rfcurated
+          - quay.io/rfcurated/postgres:16.6-alpine3.21-bnt-rfcurated
+          - quay.io/rfcurated/postgres:16.6-jammy-bnt-fips-rfcurated
+          - quay.io/rfcurated/postgres:16.6-jammy-bnt-rfcurated
+      licenses: Apache-2.0
+    apiVersion: v2
+    appVersion: 17.6.0
+    created: "2026-12-24T01:46:48.563904-05:00"
+    dependencies:
+    - name: common
+      repository: oci://quay.io/rfcurated/helmcharts
+      tags:
+      - common
+      version: 2.36.0-bnt
+    description: PostgreSQL (Postgres) is an open source object-relational database
+      known for reliability and data integrity. ACID-compliant, it supports foreign
+      keys, joins, views, triggers and stored procedures.
+    digest: 7fa94c20d49b06e573567adeb208e7619d7749b6974bbdf7bd1d0e87f2007a3b
+    keywords:
+    - postgresql
+    - postgres
+    - database
+    - sql
+    - replication
+    - cluster
+    maintainers:
+    - email: rfcurators@rapidfort.com
+      name: RapidFort Curation Team
+    name: postgresql
+    urls:
+    - postgresql-16.7.0-bnt.tgz
+    version: 16.7.0-bnt
+  - annotations:
       category: Database
       images: |
         - name: os-shell
@@ -301,6 +354,15 @@ entries:
     version: 2.0.0
   provisioning:
   - apiVersion: v2
+    created: "2026-12-24T01:46:48.5655652-05:00"
+    description: Provision secrets and PVC
+    digest: 77e00ef7bc314f6d66d7476327c25d2ec3fd601013715d7437cb8d0e8811770b
+    name: provisioning
+    type: application
+    urls:
+    - provisioning-1.0.14.tgz
+    version: 1.0.14
+  - apiVersion: v2
     created: "2025-03-25T02:12:05.606593-04:00"
     description: Provision secrets and PVC
     digest: f33b3cce8fe2631444d7580e488a7ae619366fd822dba48b0c9b5cf119e8ec5c
@@ -320,6 +382,15 @@ entries:
     version: 1.0.8
   security-common:
   - apiVersion: v2
+    created: "2026-12-24T01:46:48.5671441-05:00"
+    description: Common Security Tool to create a Keystore and encrypt sensitive values
+    digest: 6406d0a38abe2d0ceb64c79f042e9995c90f399350fe44fbf5bdcb368f13de89
+    name: security-common
+    type: application
+    urls:
+    - security-common-1.0.6.tgz
+    version: 1.0.6
+  - apiVersion: v2
     created: "2025-03-25T02:12:05.606899-04:00"
     description: Common Security Tool to create a Keystore and encrypt sensitive values
     digest: d08ea6ecc40c222ee3f2cb86d76771caa8db6ab114406e68b6bd8cb2350dd7bb
@@ -329,6 +400,15 @@ entries:
     - security-common-1.0.5.tgz
     version: 1.0.5
   thingworx-database:
+  - apiVersion: v2
+    created: "2026-12-24T01:46:48.5687139-05:00"
+    description: A Helm chart for managing a thingworx database
+    digest: 4e24da9ef0266fbe242d92cbcb92be84deaf237b401af53fb15372276bdbd63a
+    name: thingworx-database
+    type: application
+    urls:
+    - thingworx-database-1.0.5.tgz
+    version: 1.0.5
   - apiVersion: v2
     created: "2025-03-25T02:12:05.607252-04:00"
     description: A Helm chart for managing a thingworx database
@@ -389,6 +469,14 @@ entries:
     version: 1.0.1
   thingworx-server:
   - apiVersion: v2
+    created: "2026-12-24T01:46:48.5719545-05:00"
+    description: A Helm chart for deploying Thingworx on Kubernetes
+    digest: c43e09c06d1972576efc0e99c58e0e5afcb01740f3649d3214db8f13782cc1db
+    name: thingworx-server
+    urls:
+    - thingworx-server-1.3.4.tgz
+    version: 1.3.4
+  - apiVersion: v2
     created: "2026-12-24T01:18:38.8421958-05:00"
     description: A Helm chart for deploying Thingworx on Kubernetes
     digest: a79b4cf6a012770cce5e7bdd282e5b56f7107352ba611340484a307a5f703fc8
@@ -433,4 +521,4 @@ entries:
     urls:
     - zookeeper-11.4.10.tgz
     version: 11.4.10
-generated: "2026-12-24T01:18:38.8286852-05:00"
+generated: "2026-12-24T01:46:48.5553629-05:00"
