@@ -3,6 +3,15 @@ entries:
   always-on-cxserver:
   - apiVersion: v2
     appVersion: 9.2.1
+    created: "2026-12-24T01:51:23.9766704-05:00"
+    description: A Helm chart for Kubernetes
+    digest: 1aaed8de26dab5d55e76042434bfb88723a0dff17d9cef5f06bc869e89d24d3e
+    name: always-on-cxserver
+    urls:
+    - always-on-cxserver-2.1.0.tgz
+    version: 2.1.0
+  - apiVersion: v2
+    appVersion: 9.2.1
     created: "2025-03-25T02:12:05.590336-04:00"
     description: A Helm chart for Kubernetes
     digest: d83d03547de305aafe2398106377be76ee9a0457349ea7b2b0402985e7d08a1b
@@ -63,6 +72,30 @@ entries:
     - graphite-exporter-1.2.3.tgz
     version: 1.2.3
   ignite:
+  - apiVersion: v1
+    appVersion: 2.17.0
+    created: "2026-12-24T01:51:23.9782709-05:00"
+    description: Apache Ignite is an open-source distributed database, caching and
+      processing platform designed to store and compute on large volumes of data across
+      a cluster of nodes.
+    digest: 732a1744620e32988098132789e616d2836f0bdbb66f5a46b75b4c62451dfbd8
+    home: https://ignite.apache.org/
+    icon: https://ignite.apache.org/images/Ignite_tm_Logo_wht_RGB.svg
+    keywords:
+    - java
+    - datagrid
+    - caching
+    - jvm
+    - sql
+    - key-value
+    - nosql
+    - distributed
+    name: ignite
+    sources:
+    - https://github.com/apache/ignite
+    urls:
+    - ignite-2.0.25.tgz
+    version: 2.0.25
   - apiVersion: v1
     appVersion: 2.17.0
     created: "2025-03-25T02:12:05.59314-04:00"
@@ -495,6 +528,39 @@ entries:
   zookeeper:
   - annotations:
       category: Infrastructure
+      images: |
+        - name: os-shell
+          image: quay.io/rfcurated/os-shell:12-jammy-bnt-rfcurated
+        - name: zookeeper
+          image: quay.io/rfcurated/zookeeper:3.8.4-jammy-bnt-rfcurated
+      licenses: Apache-2.0
+    apiVersion: v2
+    appVersion: 3.8.2
+    created: "2026-12-24T01:51:23.9814867-05:00"
+    dependencies:
+    - name: common
+      repository: oci://registry-1.docker.io/bitnamicharts
+      tags:
+      - bitnami-common
+      version: 2.x.x
+    description: Apache ZooKeeper provides a reliable, centralized register of configuration
+      data and services for distributed applications.
+    digest: f89c4f2757c2d11be988abb8d1289b29c623729d62d355aafa83672e8fee2040
+    home: https://bitnami.com
+    icon: https://bitnami.com/assets/stacks/zookeeper/img/zookeeper-stack-220x234.png
+    keywords:
+    - zookeeper
+    maintainers:
+    - email: rfcurators@rapidfort.com
+      name: Rapidfort
+    name: zookeeper
+    sources:
+    - https://github.com/bitnami/charts/tree/main/bitnami/zookeeper
+    urls:
+    - zookeeper-11.4.11.tgz
+    version: 11.4.11
+  - annotations:
+      category: Infrastructure
       licenses: Apache-2.0
     apiVersion: v2
     appVersion: 3.8.2
@@ -521,4 +587,4 @@ entries:
     urls:
     - zookeeper-11.4.10.tgz
     version: 11.4.10
-generated: "2026-12-24T01:46:48.5553629-05:00"
+generated: "2026-12-24T01:51:23.974516-05:00"
