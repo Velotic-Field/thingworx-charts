@@ -12,6 +12,15 @@ entries:
     version: 2.0.26
   certificate-manager:
   - apiVersion: v2
+    created: "2026-12-24T01:18:38.8303698-05:00"
+    description: A Helm chart for Generating Certificates
+    digest: 02b0680ccff6127fdff8a3191cc42aee13aec47edc3fdb6ca6c5e529a94a8344
+    name: certificate-manager
+    type: application
+    urls:
+    - certificate-manager-1.1.1.tgz
+    version: 1.1.1
+  - apiVersion: v2
     created: "2025-03-25T02:12:05.590989-04:00"
     description: A Helm chart for Generating Certificates
     digest: 845b7505c93146e9dc1e90446869cb935fbac919807fb6d6cd2885ee5b13e323
@@ -158,6 +167,47 @@ entries:
   postgresql:
   - annotations:
       category: Database
+      images: |
+        - name: os-shell
+          image: docker.io/bitnami/os-shell:12-debian-12-r24
+        - name: postgres-exporter
+          image: docker.io/bitnami/postgres-exporter:0.15.0-debian-12-r36
+        - name: postgresql
+          image: docker.io/bitnami/postgresql:16.3.0-debian-12-r19
+      licenses: Apache-2.0
+    apiVersion: v2
+    appVersion: 16.3.0
+    created: "2026-12-24T01:18:38.8352279-05:00"
+    dependencies:
+    - name: common
+      repository: oci://registry-1.docker.io/bitnamicharts
+      tags:
+      - bitnami-common
+      version: 2.x.x
+    description: PostgreSQL (Postgres) is an open source object-relational database
+      known for reliability and data integrity. ACID-compliant, it supports foreign
+      keys, joins, views, triggers and stored procedures.
+    digest: aca6e3ab120aced049b1e5a8f9a5308882fa2f065e384b4c5c4730a77df3e1e2
+    home: https://bitnami.com
+    icon: https://bitnami.com/assets/stacks/postgresql/img/postgresql-stack-220x234.png
+    keywords:
+    - postgresql
+    - postgres
+    - database
+    - sql
+    - replication
+    - cluster
+    maintainers:
+    - name: Broadcom, Inc. All Rights Reserved.
+      url: https://github.com/bitnami/charts
+    name: postgresql
+    sources:
+    - https://github.com/bitnami/charts/tree/main/bitnami/postgresql
+    urls:
+    - postgresql-15.5.15.tgz
+    version: 15.5.15
+  - annotations:
+      category: Database
       licenses: Apache-2.0
     apiVersion: v2
     appVersion: 15.2.0
@@ -259,6 +309,15 @@ entries:
     urls:
     - provisioning-1.0.11.tgz
     version: 1.0.11
+  - apiVersion: v2
+    created: "2026-12-24T01:18:38.8362716-05:00"
+    description: Provision secrets and PVC
+    digest: 0b4559acb80d1efe13dfd462e2c945bba6ce944a1a3b9ea1dbd000c9457f2d04
+    name: provisioning
+    type: application
+    urls:
+    - provisioning-1.0.8.tgz
+    version: 1.0.8
   security-common:
   - apiVersion: v2
     created: "2025-03-25T02:12:05.606899-04:00"
@@ -279,6 +338,15 @@ entries:
     urls:
     - thingworx-database-1.0.4.tgz
     version: 1.0.4
+  - apiVersion: v2
+    created: "2026-12-24T01:18:38.8379078-05:00"
+    description: A Helm chart for managing a thingworx database
+    digest: ad9f246f2d5a2ae104fc673226c2d082910ff9530a69298098ddceeb4c6de8f9
+    name: thingworx-database
+    type: application
+    urls:
+    - thingworx-database-1.0.1.tgz
+    version: 1.0.1
   thingworx-gas:
   - apiVersion: v2
     appVersion: 7.1.0
@@ -299,6 +367,15 @@ entries:
     urls:
     - thingworx-monitoring-0.2.6.tgz
     version: 0.2.6
+  - apiVersion: v2
+    created: "2026-12-24T01:18:38.8389801-05:00"
+    description: A Helm chart for deploying Thingworx Grafana Dashboards
+    digest: 2b6f96ca6f5f5ab838b74b2d73793be6fb938b14e33f6e7bf8f1b1095bf70b88
+    name: thingworx-monitoring
+    type: application
+    urls:
+    - thingworx-monitoring-0.2.1.tgz
+    version: 0.2.1
   thingworx-postgres:
   - apiVersion: v2
     created: "2025-03-25T02:12:05.610402-04:00"
@@ -311,6 +388,14 @@ entries:
     - thingworx-postgres-1.0.1.tgz
     version: 1.0.1
   thingworx-server:
+  - apiVersion: v2
+    created: "2026-12-24T01:18:38.8421958-05:00"
+    description: A Helm chart for deploying Thingworx on Kubernetes
+    digest: a79b4cf6a012770cce5e7bdd282e5b56f7107352ba611340484a307a5f703fc8
+    name: thingworx-server
+    urls:
+    - thingworx-server-1.1.4.tgz
+    version: 1.1.4
   - apiVersion: v2
     created: "2025-03-25T02:12:05.613073-04:00"
     description: A Helm chart for deploying Thingworx on Kubernetes
@@ -348,4 +433,4 @@ entries:
     urls:
     - zookeeper-11.4.10.tgz
     version: 11.4.10
-generated: "2025-03-25T02:12:05.589311-04:00"
+generated: "2026-12-24T01:18:38.8286852-05:00"
