@@ -2,6 +2,9 @@
 
 Thingworx helm-chart repo
 
+- Guide: https://velotic-field.github.io/twx-k8s-public/
+- Samples that use these charts: [Velotic-Field/twx-k8s-public](https://github.com/Velotic-Field/twx-k8s-public)
+
 
 ## Usage
 
@@ -14,6 +17,8 @@ find . -iname '*.tgz' -maxdepth 1 -exec tar -xzf {} -C src \;
 ```bash
 helm repo index .
 ```
+
+<sub>Maintained by Desheng Xu. The content of this repository is published automatically, so a change made here is lost with the next update. To report a problem or suggest a change, please [open an issue](https://github.com/Velotic-Field/thingworx-charts/issues).</sub>
 
 <!-- VELOTIC-LEGAL-START (INTERIM) -->
 ### Disclaimer
